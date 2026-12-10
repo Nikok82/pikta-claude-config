@@ -1,0 +1,12 @@
+# Segreti e ambienti locali — NON committare
+.env
+.env.*
+*.local
+secrets/
+*.key
+*.pem
+
+# Sistema
+.DS_Store
+Thumbs.db
+node_modules/

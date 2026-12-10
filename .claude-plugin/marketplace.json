@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "pikta",
+  "description": "Fonte unica di subagenti, skill, comandi e server MCP condivisi di Pikta / Niko.",
+  "version": "0.1.0",
+  "owner": {
+    "name": "Pikta"
+  },
+  "plugins": [
+    {
+      "name": "pikta-core",
+      "source": "./plugins/pikta-core",
+      "description": "Subagenti, skill, comandi e MCP condivisi di Pikta/Niko.",
+      "version": "0.1.0"
+    }
+  ]
+}

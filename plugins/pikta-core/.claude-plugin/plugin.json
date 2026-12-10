@@ -1,0 +1,8 @@
+{
+  "name": "pikta-core",
+  "description": "Subagenti, skill, comandi e MCP condivisi di Pikta/Niko.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pikta"
+  }
+}
